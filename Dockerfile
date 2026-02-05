@@ -3,6 +3,14 @@ FROM node:18-alpine as build
 
 WORKDIR /app
 
+# Argumentos de build
+ARG VITE_API_BASE_URL
+ARG VITE_APP_NAME
+
+# Definir como variáveis de ambiente para o build
+ENV VITE_API_BASE_URL=$VITE_API_BASE_URL
+ENV VITE_APP_NAME=$VITE_APP_NAME
+
 # Copy package files
 COPY package*.json ./
 

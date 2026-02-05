@@ -169,13 +169,17 @@ Gerenciamento automático de autenticação:
 git clone [URL_DO_REPOSITORIO]
 cd pet-manager
 
-# 2. Instale as dependências
+# 2. Configure as variáveis de ambiente
+cp .env.example .env
+# Edite o arquivo .env se necessário
+
+# 3. Instale as dependências
 npm install
 
-# 3. Execute em modo desenvolvimento
+# 4. Execute em modo desenvolvimento
 npm run dev
 
-# 4. Acesse no navegador
+# 5. Acesse no navegador
 http://localhost:5173
 ```
 
